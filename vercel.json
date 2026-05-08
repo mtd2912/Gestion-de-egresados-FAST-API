@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/index.py", "use": "@vercel/python" },
+    { "src": "public/**", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "^/$", "dest": "/public/index.html" },
+    { "src": "^/(pages|js|css|img)/(.*)", "dest": "/public/$1/$2" },
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/api/index.py" }
+  ]
+}

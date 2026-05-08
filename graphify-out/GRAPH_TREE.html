@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>/ — graphify tree viewer</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    h1 {
+      margin: 20px 0 0 24px;
+      font-size: 2.2rem;
+      font-weight: bold;
+      color: #1e3a56;
+    }
+    .controls {
+      margin: 20px 0 15px 24px;
+    }
+    button {
+      margin-right: 10px;
+      padding: 8px 18px;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background 0.2s ease-in-out;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    button:active {
+      background: #004085;
+    }
+    #tree-container {
+      width: calc(100vw - 48px); /* Adjust for body margin/padding */
+      height: 85vh;
+      overflow: auto;
+      border-radius: 8px;
+      background: #fff;
+      margin-left: 24px;
+      margin-right: 24px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      border: 1px solid #ddd;
+    }
+    svg {
+      background: #fff;
+      border-radius: 8px;
+      display: block; /* Important for D3 */
+    }
+    .node circle {
+      stroke-width: 2.5px;
+    }
+    .node text { /* Base style for the <text> container */
+      font: 13px 'Segoe UI', sans-serif;
+      paint-order: stroke fill; /* Ensures text is readable over lines */
+      stroke: #fff; /* White halo */
+      stroke-width: 3px; /* Halo thickness */
+      stroke-linejoin: round;
+      stroke-opacity: 0.85; /* Halo opacity */
+    }
+    .link {
+      fill: none;
+      stroke-opacity: 0.7;
+      stroke-width: 2px;
+    }
+  </style>
+</head>
+<body>
+  <h1>/ — Knowledge Graph</h1>
+  <div class="controls">
+    <button onclick="expandAll()">Expand All</button>
+    <button onclick="collapseAll()">Collapse All</button>
+    <button onclick="resetView()">Reset View</button>
+  </div>
+  <div id="tree-container">
+    <svg id="tree-svg" width="6000" height="8000"></svg>
+  </div>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script>
+    const initialJsonData = {"name":"/","total_count":256,"children":[{"name":"api","total_count":1,"children":[{"name":"index.py","total_count":1,"children":[]}]},{"name":"app","total_count":89,"children":[{"name":"config","total_count":7,"children":[{"name":"db_config.py","total_count":1,"children":[{"name":"get_db_connection()","total_count":1,"children":[]}]},{"name":"security.py","total_count":6,"children":[{"name":"crear_token()","total_count":1,"children":[]},{"name":"rol_requerido()","total_count":1,"children":[]},{"name":"verificar_acceso_modulo()","total_count":1,"children":[]},{"name":"verificar_admin()","total_count":1,"children":[]},{"name":"verificar_rol()","total_count":1,"children":[]},{"name":"verificar_token()","total_count":1,"children":[]}]}]},{"name":"controllers","total_count":13,"children":[{"name":"faculty_controller.py","total_count":1,"children":[{"name":".get_faculty_by_id()","total_count":1,"children":[]}]},{"name":"program_controller.py","total_count":1,"children":[{"name":"proram_controller","total_count":1,"children":[]}]},{"name":"academic_levels_controller.py","total_count":1,"children":[]},{"name":"continuing_education_controller.py","total_count":1,"children":[]},{"name":"contract_types_controller.py","total_count":1,"children":[]},{"name":"employment_statuses_controller.py","total_count":1,"children":[]},{"name":"graduates_controller.py","total_count":1,"children":[]},{"name":"job_offer_controller.py","total_count":1,"children":[]},{"name":"jobs_controller.py","total_count":1,"children":[]},{"name":"sectors_controller.py","total_count":1,"children":[]},{"name":"user_controller.py","total_count":1,"children":[]},{"name":"user_type_controller.py","total_count":1,"children":[]},{"name":"work_supervisor_controller.py","total_count":1,"children":[]}]},{"name":"models","total_count":13,"children":[{"name":"academic_levels_model.py","total_count":1,"children":[{"name":"academic_levels","total_count":1,"children":[]}]},{"name":"faculty_model.py","total_count":1,"children":[{"name":"faculty","total_count":1,"children":[]}]},{"name":"job_offer_model.py","total_count":1,"children":[{"name":"job_offer","total_count":1,"children":[]}]},{"name":"jobs_model.py","total_count":1,"children":[{"name":"jobs","total_count":1,"children":[]}]},{"name":"program_model.py","total_count":1,"children":[{"name":"program","total_count":1,"children":[]}]},{"name":"sectors_model.py","total_count":1,"children":[{"name":"sectors","total_count":1,"children":[]}]},{"name":"user_model.py","total_count":1,"children":[{"name":"users","total_count":1,"children":[]}]},{"name":"user_type_model.py","total_count":1,"children":[{"name":"user_type","total_count":1,"children":[]}]},{"name":"continuing_education_model.py","total_count":1,"children":[]},{"name":"contract_types_model.py","total_count":1,"children":[]},{"name":"employment_statuses_model.py","total_count":1,"children":[]},{"name":"graduates_model.py","total_count":1,"children":[]},{"name":"work_supervisor_model.py","total_count":1,"children":[]}]},{"name":"routes","total_count":55,"children":[{"name":"academic_levels_routes.py","total_count":4,"children":[{"name":"create_academic_level()","total_count":1,"children":[]},{"name":"delete_academic_level()","total_count":1,"children":[]},{"name":"edit_academic_level()","total_count":1,"children":[]},{"name":"get_academic_level()","total_count":1,"children":[]}]},{"name":"continuing_education_routes.py","total_count":4,"children":[{"name":"create_continuing_education()","total_count":1,"children":[]},{"name":"delete_continuing_education()","total_count":1,"children":[]},{"name":"edit_continuing_education()","total_count":1,"children":[]},{"name":"get_continuing_education()","total_count":1,"children":[]}]},{"name":"contract_types_routes.py","total_count":4,"children":[{"name":"create_contract_type()","total_count":1,"children":[]},{"name":"delete_contract_type()","total_count":1,"children":[]},{"name":"edit_contract_type()","total_count":1,"children":[]},{"name":"get_contract_type()","total_count":1,"children":[]}]},{"name":"employment_statuses_routes.py","total_count":4,"children":[{"name":"create_employment_status()","total_count":1,"children":[]},{"name":"delete_employment_status()","total_count":1,"children":[]},{"name":"edit_employment_status()","total_count":1,"children":[]},{"name":"get_employment_status()","total_count":1,"children":[]}]},{"name":"facultu_routes.py","total_count":5,"children":[{"name":"create_faculty()","total_count":1,"children":[]},{"name":"delete_faculty()","total_count":1,"children":[]},{"name":"edit_faculty()","total_count":1,"children":[]},{"name":"get_faculties()","total_count":1,"children":[]},{"name":"get_faculty()","total_count":1,"children":[]}]},{"name":"graduates_routes.py","total_count":4,"children":[{"name":"create_graduates()","total_count":1,"children":[]},{"name":"delete_graduate()","total_count":1,"children":[]},{"name":"edit_graduate()","total_count":1,"children":[]},{"name":"get_graduate()","total_count":1,"children":[]}]},{"name":"job_offer_routes.py","total_count":4,"children":[{"name":"create_job_offer()","total_count":1,"children":[]},{"name":"delete_job_offer()","total_count":1,"children":[]},{"name":"edit_job_offer()","total_count":1,"children":[]},{"name":"get_job_offer()","total_count":1,"children":[]}]},{"name":"jobs_routes.py","total_count":4,"children":[{"name":"create_job()","total_count":1,"children":[]},{"name":"delete_job()","total_count":1,"children":[]},{"name":"edit_job()","total_count":1,"children":[]},{"name":"get_job()","total_count":1,"children":[]}]},{"name":"program_routes.py","total_count":4,"children":[{"name":"create_program()","total_count":1,"children":[]},{"name":"delete_program()","total_count":1,"children":[]},{"name":"edit_program()","total_count":1,"children":[]},{"name":"get_program()","total_count":1,"children":[]}]},{"name":"roles_routes.py","total_count":1,"children":[{"name":"login_U()","total_count":1,"children":[]}]},{"name":"sectors_routes.py","total_count":4,"children":[{"name":"create_sector()","total_count":1,"children":[]},{"name":"delete_sector()","total_count":1,"children":[]},{"name":"edit_sector()","total_count":1,"children":[]},{"name":"get_sector()","total_count":1,"children":[]}]},{"name":"user_type_routes.py","total_count":2,"children":[{"name":"create_user_type()","total_count":1,"children":[]},{"name":"get_all_user_type()","total_count":1,"children":[]}]},{"name":"users_routes.py","total_count":6,"children":[{"name":"create_user()","total_count":1,"children":[]},{"name":"delete_user()","total_count":1,"children":[]},{"name":"edit_user()","total_count":1,"children":[]},{"name":"get_all_users()","total_count":1,"children":[]},{"name":"get_user()","total_count":1,"children":[]},{"name":"validar_user()","total_count":1,"children":[]}]},{"name":"work_supervisor_routes.py","total_count":5,"children":[{"name":"create_work_supervisor()","total_count":1,"children":[]},{"name":"delete_work_supervisor()","total_count":1,"children":[]},{"name":"edit_work_supervisor()","total_count":1,"children":[]},{"name":"get_all_work_supervisor()","total_count":1,"children":[]},{"name":"get_work_supervisor()","total_count":1,"children":[]}]}]},{"name":"main.py","total_count":1,"children":[]}]},{"name":"public","total_count":166,"children":[{"name":"js","total_count":166,"children":[{"name":"components","total_count":47,"children":[{"name":"app-header.js","total_count":1,"children":[{"name":"AppHeader","total_count":1,"children":[]}]},{"name":"confirmation-modal.js","total_count":2,"children":[{"name":"._closeModal()","total_count":1,"children":[]},{"name":"._createModal()","total_count":1,"children":[]}]},{"name":"crud-tabs-manager.js","total_count":5,"children":[{"name":".findElementByPattern()","total_count":1,"children":[]},{"name":".getSection()","total_count":1,"children":[]},{"name":".hideAllSections()","total_count":1,"children":[]},{"name":".toggleSection()","total_count":1,"children":[]},{"name":".updateButtonStates()","total_count":1,"children":[]}]},{"name":"curd-actions-bar.js","total_count":2,"children":[{"name":".setupEventListeners()","total_count":1,"children":[]},{"name":"CrudActionsBar","total_count":1,"children":[]}]},{"name":"footer.js","total_count":3,"children":[{"name":".connectedCallback()","total_count":1,"children":[]},{"name":".constructor()","total_count":1,"children":[]},{"name":"AppFooter","total_count":1,"children":[]}]},{"name":"loading-spinner.js","total_count":8,"children":[{"name":"._createCardSkeleton()","total_count":1,"children":[]},{"name":"._createListSkeleton()","total_count":1,"children":[]},{"name":"._createSpinner()","total_count":1,"children":[]},{"name":"._createTableRowSkeleton()","total_count":1,"children":[]},{"name":".create()","total_count":1,"children":[]},{"name":".hide()","total_count":1,"children":[]},{"name":".remove()","total_count":1,"children":[]},{"name":"SkeletonLoader","total_count":1,"children":[]}]},{"name":"logout.js","total_count":2,"children":[{"name":".setupEvents()","total_count":1,"children":[]},{"name":"LogoutButton","total_count":1,"children":[]}]},{"name":"sidebar.js","total_count":3,"children":[{"name":".getCurrentPage()","total_count":1,"children":[]},{"name":".render()","total_count":1,"children":[]},{"name":"AppSidebar","total_count":1,"children":[]}]},{"name":"toast-notification.js","total_count":10,"children":[{"name":"._createToast()","total_count":1,"children":[]},{"name":"._escapeHtml()","total_count":1,"children":[]},{"name":"._getContainer()","total_count":1,"children":[]},{"name":"._removeToast()","total_count":1,"children":[]},{"name":".error()","total_count":1,"children":[]},{"name":".info()","total_count":1,"children":[]},{"name":".show()","total_count":1,"children":[]},{"name":".success()","total_count":1,"children":[]},{"name":".warning()","total_count":1,"children":[]},{"name":"Toast","total_count":1,"children":[]}]},{"name":"user-button.js","total_count":9,"children":[{"name":"dropdownMenu","total_count":1,"children":[]},{"name":"email","total_count":1,"children":[]},{"name":"imagenes","total_count":1,"children":[]},{"name":"img","total_count":1,"children":[]},{"name":"otherDropdown","total_count":1,"children":[]},{"name":"rect","total_count":1,"children":[]},{"name":"userBtns","total_count":1,"children":[]},{"name":"userMenu","total_count":1,"children":[]},{"name":"userNames","total_count":1,"children":[]}]},{"name":"datatable-initializer.js","total_count":1,"children":[]},{"name":"quick-access-cards.js","total_count":1,"children":[]}]},{"name":"modules","total_count":86,"children":[{"name":"academic_level.js","total_count":4,"children":[{"name":"cargarNivelesAcademicos()","total_count":1,"children":[]},{"name":"eliminarNivelAcademico()","total_count":1,"children":[]},{"name":"listaAL","total_count":1,"children":[]},{"name":"obtenerNivelPorId()","total_count":1,"children":[]}]},{"name":"continuing_education.js","total_count":4,"children":[{"name":"cargarEducacionContinua()","total_count":1,"children":[]},{"name":"eliminarEducacionContinua()","total_count":1,"children":[]},{"name":"listaCE","total_count":1,"children":[]},{"name":"obtenerEducacionPorId()","total_count":1,"children":[]}]},{"name":"contract_types.js","total_count":4,"children":[{"name":"cargarTiposContrato()","total_count":1,"children":[]},{"name":"eliminarTipoContrato()","total_count":1,"children":[]},{"name":"listaCT","total_count":1,"children":[]},{"name":"obtenerContratoPorId()","total_count":1,"children":[]}]},{"name":"employment_statuses.js","total_count":2,"children":[{"name":"eliminarEstado()","total_count":1,"children":[]},{"name":"obtenerEstadoPorId()","total_count":1,"children":[]}]},{"name":"faculty.js","total_count":6,"children":[{"name":"cargarFacultades()","total_count":1,"children":[]},{"name":"configurarFormularioCrear()","total_count":1,"children":[]},{"name":"contenedorLista","total_count":1,"children":[]},{"name":"eliminarFacultad()","total_count":1,"children":[]},{"name":"enviarPeticion()","total_count":1,"children":[]},{"name":"obtenerFacultadPorId()","total_count":1,"children":[]}]},{"name":"graduates.js","total_count":3,"children":[{"name":"eliminarGraduado()","total_count":1,"children":[]},{"name":"listaG","total_count":1,"children":[]},{"name":"obtenerGraduadoPorId()","total_count":1,"children":[]}]},{"name":"job_offer.js","total_count":7,"children":[{"name":"aplicarOferta()","total_count":1,"children":[]},{"name":"cargarOfertas()","total_count":1,"children":[]},{"name":"eliminaroferta()","total_count":1,"children":[]},{"name":"lista","total_count":1,"children":[]},{"name":"logout()","total_count":1,"children":[]},{"name":"obtenerOfertaParaEditar()","total_count":1,"children":[]},{"name":"oferta","total_count":1,"children":[]}]},{"name":"jobs.js","total_count":11,"children":[{"name":"cargarEmpleos()","total_count":1,"children":[]},{"name":"contenedorIndividual","total_count":1,"children":[]},{"name":"eliminarEmpleo()","total_count":1,"children":[]},{"name":"formBuscar","total_count":1,"children":[]},{"name":"formCrear","total_count":1,"children":[]},{"name":"formEditar","total_count":1,"children":[]},{"name":"formEliminar","total_count":1,"children":[]},{"name":"id_type","total_count":1,"children":[]},{"name":"listaJobs","total_count":1,"children":[]},{"name":"obtenerEmpleoPorId()","total_count":1,"children":[]},{"name":"token","total_count":1,"children":[]}]},{"name":"login.js","total_count":7,"children":[{"name":"btnLogin","total_count":1,"children":[]},{"name":"eyeIcon","total_count":1,"children":[]},{"name":"formData","total_count":1,"children":[]},{"name":"loginForm","total_count":1,"children":[]},{"name":"mensajeDiv","total_count":1,"children":[]},{"name":"passwordInput","total_count":1,"children":[]},{"name":"togglePasswordBtn","total_count":1,"children":[]}]},{"name":"programa.js","total_count":3,"children":[{"name":"eliminarPrograma()","total_count":1,"children":[]},{"name":"listaPG","total_count":1,"children":[]},{"name":"obtenerProgramaPorId()","total_count":1,"children":[]}]},{"name":"report.js","total_count":22,"children":[{"name":"actualizarContadorTotal()","total_count":1,"children":[]},{"name":"actualizarKPIs()","total_count":1,"children":[]},{"name":"allGraduates","total_count":1,"children":[]},{"name":"allLevels","total_count":1,"children":[]},{"name":"allPrograms","total_count":1,"children":[]},{"name":"allStatuses","total_count":1,"children":[]},{"name":"badgeEstado()","total_count":1,"children":[]},{"name":"cargarEstados()","total_count":1,"children":[]},{"name":"cargarGraduados()","total_count":1,"children":[]},{"name":"cargarNiveles()","total_count":1,"children":[]},{"name":"cargarProgramas()","total_count":1,"children":[]},{"name":"ESTADOS_EMPLEADO","total_count":1,"children":[]},{"name":"estadoVacioHTML()","total_count":1,"children":[]},{"name":"exportarPDF()","total_count":1,"children":[]},{"name":"filteredData","total_count":1,"children":[]},{"name":"generarReporte()","total_count":1,"children":[]},{"name":"limpiarFiltros()","total_count":1,"children":[]},{"name":"nombreNivel()","total_count":1,"children":[]},{"name":"nombrePrograma()","total_count":1,"children":[]},{"name":"poblarSelectores()","total_count":1,"children":[]},{"name":"renderizarResultados()","total_count":1,"children":[]},{"name":"rol","total_count":1,"children":[]}]},{"name":"sectors.js","total_count":3,"children":[{"name":"cargarSectores()","total_count":1,"children":[]},{"name":"eliminarSector()","total_count":1,"children":[]},{"name":"obtenerSectorPorId()","total_count":1,"children":[]}]},{"name":"tabs.js","total_count":1,"children":[{"name":"TabsModule","total_count":1,"children":[]}]},{"name":"user.js","total_count":2,"children":[{"name":"data","total_count":1,"children":[]},{"name":"registrarUsuario()","total_count":1,"children":[]}]},{"name":"user_types.js","total_count":3,"children":[{"name":"cargarUserTypes()","total_count":1,"children":[]},{"name":"eliminarUserType()","total_count":1,"children":[]},{"name":"obtenerUserTypePorId()","total_count":1,"children":[]}]},{"name":"work_supervisor.js","total_count":4,"children":[{"name":"cargarSupervisores()","total_count":1,"children":[]},{"name":"eliminarSupervisor()","total_count":1,"children":[]},{"name":"listaWS","total_count":1,"children":[]},{"name":"obtenerSupervisorPorId()","total_count":1,"children":[]}]}]},{"name":"shared","total_count":33,"children":[{"name":"access-control.js","total_count":1,"children":[{"name":"graduatesPages","total_count":1,"children":[]}]},{"name":"api-interceptor.js","total_count":3,"children":[{"name":"obtenerTiempoExpiracionToken()","total_count":1,"children":[]},{"name":"redirigirAlLogin()","total_count":1,"children":[]},{"name":"verificarExpiracionToken()","total_count":1,"children":[]}]},{"name":"email-notifier.js","total_count":14,"children":[{"name":".enviar()","total_count":1,"children":[]},{"name":".init()","total_count":1,"children":[]},{"name":".notificarAccionCritica()","total_count":1,"children":[]},{"name":".notificarGraduadoCreado()","total_count":1,"children":[]},{"name":".notificarGraduadoEditado()","total_count":1,"children":[]},{"name":".notificarGraduadoEliminado()","total_count":1,"children":[]},{"name":".notificarOfertaCreada()","total_count":1,"children":[]},{"name":".notificarOfertaEliminada()","total_count":1,"children":[]},{"name":".notificarReporte()","total_count":1,"children":[]},{"name":".notificarUsuarioEliminado()","total_count":1,"children":[]},{"name":".notificarUsuarioRegistrado()","total_count":1,"children":[]},{"name":"construirHTMLCorreo()","total_count":1,"children":[]},{"name":"EMAIL_CONFIG","total_count":1,"children":[]},{"name":"EVENTOS","total_count":1,"children":[]}]},{"name":"script.js","total_count":9,"children":[{"name":"banner1Images","total_count":1,"children":[]},{"name":"banner2Images","total_count":1,"children":[]},{"name":"closeBtn","total_count":1,"children":[]},{"name":"createBanner()","total_count":1,"children":[]},{"name":"defaultActive","total_count":1,"children":[]},{"name":"hamburger","total_count":1,"children":[]},{"name":"isClickInside","total_count":1,"children":[]},{"name":"menuLinks","total_count":1,"children":[]},{"name":"sidebar","total_count":1,"children":[]}]},{"name":"session-validator.js","total_count":6,"children":[{"name":"expires","total_count":1,"children":[]},{"name":"isProtected","total_count":1,"children":[]},{"name":"noCache","total_count":1,"children":[]},{"name":"pragma","total_count":1,"children":[]},{"name":"protectedPages","total_count":1,"children":[]},{"name":"validateSession()","total_count":1,"children":[]}]}]}]}]}]};
+
+    function transformData(jsonData) {
+        // Helper function to recursively build the children structure
+        function processNode(node, parentL1StageName) {
+            let displayName = node.name;
+            // Append total_count if it exists and is not already in the name
+            if (node.total_count !== undefined) {
+                if (!/\(Total Count: \d+\)$/.test(displayName)) {
+                    displayName += ` (Total Count: ${node.total_count})`;
+                }
+            }
+
+            const newNode = { name: displayName };
+
+            if (parentL1StageName === "Root") {
+                 newNode.originalStageName = node.name;
+            } else {
+                newNode.originalStageName = parentL1StageName;
+            }
+
+            if (node.children && node.children.length > 0) {
+                const stageNameToPass = (parentL1StageName === "Root") ? node.name : parentL1StageName;
+                newNode.children = node.children.map(child => processNode(child, stageNameToPass));
+            }
+
+            return newNode;
+        }
+
+        let rootDisplayName = jsonData.name;
+        if (jsonData.total_count !== undefined && !/\(Total Count: \d+\)$/.test(rootDisplayName)) {
+            rootDisplayName += ` (Total Count: ${jsonData.total_count})`;
+        }
+
+        return {
+            name: rootDisplayName,
+            originalStageName: "Root",
+            children: (jsonData.children || []).map(child => processNode(child, "Root"))
+        };
+    }
+
+    const treeData = transformData(initialJsonData);
+
+    // Auto-populated phaseColors: every depth-1 child of the root gets
+    // a stable colour from a bigger palette so all top-level dirs are
+    // distinguishable.
+    const PALETTE = [
+      ["#3498DB","#2980B9","#AED6F1"], ["#2ECC71","#27AE60","#A9DFBF"],
+      ["#E74C3C","#C0392B","#F5B7B1"], ["#9B59B6","#8E44AD","#D7BDE2"],
+      ["#F39C12","#D68910","#FAD7A0"], ["#1ABC9C","#117864","#A2D9CE"],
+      ["#34495E","#1B2631","#ABB2B9"], ["#E67E22","#BA4A00","#F5CBA7"],
+      ["#16A085","#0E6655","#A2D9CE"], ["#D35400","#A04000","#EDBB99"],
+      ["#7F8C8D","#566573","#D5DBDB"], ["#C0392B","#7B241C","#F5B7B1"],
+      ["#2E86C1","#1B4F72","#A9CCE3"], ["#28B463","#196F3D","#A9DFBF"],
+      ["#AF7AC5","#6C3483","#D2B4DE"],
+    ];
+    const phaseColors = { "Root": { fill: "#4A4A4A", stroke: "#333333", collapsedFill: "#6C757D" },
+                          "Default": { fill: "#BDC3C7", stroke: "#95A5A6", collapsedFill: "#ECF0F1" } };
+    (initialJsonData.children || []).forEach((c, i) => {
+      const pal = PALETTE[i % PALETTE.length];
+      phaseColors[c.name] = { fill: pal[0], stroke: pal[1], collapsedFill: pal[2] };
+    });
+
+    const levelSpecificPalettes = {
+      0: { fill: "#4A4A4A", stroke: "#333333", collapsedFill: "#6C757D" },
+      2: { fill: "#6ab04c", stroke: "#508a38", collapsedFill: "#a3d391" },
+      3: { fill: "#f0932b", stroke: "#d0730f", collapsedFill: "#f6c07e" },
+      4: { fill: "#be2edd", stroke: "#a01cb3", collapsedFill: "#e08bf2" },
+      5: { fill: "#00a8ff", stroke: "#007ac1", collapsedFill: "#74d2ff" },
+      6: { fill: "#e55039", stroke: "#c23620", collapsedFill: "#f09a8d" },
+      default: { fill: "#747d8c", stroke: "#57606f", collapsedFill: "#a4b0be" }
+    };
+
+    const svgElement = d3.select("#tree-svg");
+    const initialSvgWidth = +svgElement.attr("width");
+    const initialSvgHeight = +svgElement.attr("height");
+    const margin = { top: 40, right: 120, bottom: 80, left: 450 };
+    let width = initialSvgWidth - margin.left - margin.right;
+    let height = initialSvgHeight - margin.top - margin.bottom;
+    const duration = 500;
+    let nodeCounter = 0;
+    const g = svgElement.append("g").attr("transform", `translate(${margin.left},${margin.top})`);
+    const treemap = d3.tree().nodeSize([40, 0]);
+    let rootNode = d3.hierarchy(treeData, d => d.children);
+    rootNode.x0 = 0;
+    rootNode.y0 = 0;
+
+    if (rootNode.children) {
+      rootNode.children.forEach(d_child => {
+        if (d_child.children) { collapseBranch(d_child); }
+      });
+    }
+    updateTree(rootNode);
+
+    function collapseBranch(d) { if (d.children) { d._children = d.children; d._children.forEach(collapseBranch); d.children = null; } }
+    function expandBranch(d) { if (d._children) { d.children = d._children; d._children = null; } if (d.children) { d.children.forEach(expandBranch); } }
+    window.expandAll = () => { expandBranch(rootNode); updateTree(rootNode); };
+    window.collapseAll = () => { if (rootNode.children) { rootNode.children.forEach(collapseBranch); } updateTree(rootNode); };
+    window.resetView = () => { if (rootNode.children) { rootNode.children.forEach(d_child => { if (d_child.children || d_child._children) { collapseBranch(d_child); } }); } if (rootNode._children && !rootNode.children) { rootNode.children = rootNode._children; rootNode._children = null; } updateTree(rootNode); };
+
+    function updateTree(source) {
+      const treeLayoutData = treemap(rootNode);
+      let nodes = treeLayoutData.descendants();
+      let links = treeLayoutData.descendants().slice(1);
+
+      let minX = 0;
+      let maxX = 0;
+      if (nodes.length > 0) {
+        minX = d3.min(nodes, d => d.x);
+        maxX = d3.max(nodes, d => d.x);
+      }
+
+      let neededHeight = Math.max(initialSvgHeight, maxX - minX + margin.top + margin.bottom + 100);
+      svgElement.transition().duration(duration / 2).attr("height", neededHeight);
+      g.transition().duration(duration / 2).attr("transform", `translate(${margin.left},${margin.top - minX + 40})`);
+
+      nodes.forEach(d => { d.y = d.depth * 400; }); // Adjust horizontal separation if needed
+
+      const node = g.selectAll('g.node').data(nodes, d => d.id || (d.id = ++nodeCounter));
+      const nodeEnter = node.enter().append('g')
+        .attr('class', d => "node" + (d.children || d._children ? " node--internal" : " node--leaf") + (d._children ? " _children" : ""))
+        .attr('transform', d => `translate(${source.y0},${source.x0})`)
+        .on('click', (event, d) => { if (d.children) { d._children = d.children; d.children = null; } else if (d._children) { d.children = d._children; d._children = null; } updateTree(d); })
+        .style('cursor', d => (d.children || d._children) ? 'pointer' : 'default');
+
+      nodeEnter.append('circle').attr('r', 1e-6);
+
+      nodeEnter.append('text')
+        .attr('dy', '.35em')
+        .attr('x', d => d.children || d._children ? -14 : 14)
+        .attr('text-anchor', d => d.children || d._children ? 'end' : 'start')
+        .style("fill-opacity", 1e-6)
+        .call(wrapText, 380);
+
+      const nodeUpdate = nodeEnter.merge(node);
+      nodeUpdate.transition().duration(duration)
+        .attr('transform', d => `translate(${d.y},${d.x})`)
+        .attr('class', d => "node" + (d.children ? " node--internal" : " node--leaf") + (d._children ? " node--internal _children" : ""));
+
+      nodeUpdate.select('circle').attr('r', 8.5)
+        .style('fill', d => {
+            let palette;
+            if (d.depth === 0) {
+                palette = levelSpecificPalettes[0];
+            } else if (d.depth === 1) {
+                palette = phaseColors[d.data.originalStageName] || phaseColors.Default;
+            } else {
+                palette = levelSpecificPalettes[d.depth] || levelSpecificPalettes.default;
+            }
+            if (d._children) return palette.collapsedFill;
+            if (d.children) return palette.fill;
+            return "#fff";
+        })
+        .style('stroke', d => {
+            let palette;
+            if (d.depth === 0) {
+                palette = levelSpecificPalettes[0];
+            } else if (d.depth === 1) {
+                palette = phaseColors[d.data.originalStageName] || phaseColors.Default;
+            } else {
+                palette = levelSpecificPalettes[d.depth] || levelSpecificPalettes.default;
+            }
+            return palette.stroke;
+        });
+      nodeUpdate.select('text').style("fill-opacity", 1).call(wrapText, 380);
+
+      const nodeExit = node.exit().transition().duration(duration).attr('transform', d => `translate(${source.y},${source.x})`).remove();
+      nodeExit.select('circle').attr('r', 1e-6);
+      nodeExit.select('text').style('fill-opacity', 1e-6);
+
+      const link = g.selectAll('path.link').data(links, d => d.id);
+      const linkEnter = link.enter().insert('path', "g").attr('class', 'link').attr('d', d => { const o = { x: source.x0, y: source.y0 }; return diagonal(o, o); });
+
+      linkEnter.merge(link).transition().duration(duration).attr('d', d => diagonal(d, d.parent))
+        .style('stroke', d => {
+            const sourceNode = d.parent;
+            if (!sourceNode) return phaseColors.Default.stroke;
+            const l1AncestorName = sourceNode.data.originalStageName;
+            const colorPalette = phaseColors[l1AncestorName] || phaseColors.Default;
+            return colorPalette.stroke;
+        });
+      link.exit().transition().duration(duration).attr('d', d => { const o = { x: source.x, y: source.y }; return diagonal(o, o); }).remove();
+      nodes.forEach(d => { d.x0 = d.x; d.y0 = d.y; });
+    }
+
+    function diagonal(s, d) { return `M ${s.y} ${s.x} C ${(s.y + d.y) / 2} ${s.x}, ${(s.y + d.y) / 2} ${d.x}, ${d.y} ${d.x}`; }
+
+    function wrapText(textElements, maxWidth) {
+        const textPartColors = {
+            name: '#343a40',
+            count: '#0056b3'
+        };
+        const countRegex = /(\s\(Total Count: \d+\))$/;
+
+        textElements.each(function () {
+            const textD3 = d3.select(this);
+            const originalNodeText = textD3.datum().data.name;
+            const x = parseFloat(textD3.attr("x") || 0);
+            const initialDy = textD3.attr("dy");
+            const textAnchor = textD3.attr("text-anchor");
+            const lineHeight = 1.1;
+
+            textD3.text(null);
+
+            let namePart = originalNodeText;
+            let countPartText = "";
+
+            const countMatch = originalNodeText.match(countRegex);
+            if (countMatch && originalNodeText.endsWith(countMatch[0])) {
+                namePart = originalNodeText.substring(0, originalNodeText.length - countMatch[0].length).trim();
+                countPartText = countMatch[0].trim();
+            }
+
+            const tokens = [];
+            namePart.split(/\s+/).filter(Boolean).forEach(word => {
+                tokens.push({ text: word, type: 'name' });
+            });
+            if (countPartText) {
+                tokens.push({ text: countPartText, type: 'count' });
+            }
+
+            if (tokens.length === 0 && originalNodeText) {
+                tokens.push({ text: originalNodeText, type: 'name' });
+            }
+
+            let currentTspan = textD3.append("tspan").attr("x", x).attr("dy", initialDy);
+            if (textAnchor === "end") currentTspan.attr("text-anchor", "end");
+
+            let lineTokens = [];
+
+            for (let i = 0; i < tokens.length; i++) {
+                const tokenObj = tokens[i];
+
+                lineTokens.push(tokenObj);
+                currentTspan.text(lineTokens.map(t => t.text).join(" "));
+
+                if (currentTspan.node().getComputedTextLength() > maxWidth && lineTokens.length > 1) {
+                    lineTokens.pop();
+
+                    currentTspan.text(null);
+                    lineTokens.forEach((prevToken, idx) => {
+                        currentTspan.append("tspan")
+                            .text((idx > 0 ? " " : "") + prevToken.text)
+                            .style("fill", textPartColors[prevToken.type] || textPartColors.name)
+                            .style("font-weight", prevToken.type === 'count' ? "bold" : "normal");
+                    });
+
+                    lineTokens = [tokenObj];
+                    currentTspan = textD3.append("tspan").attr("x", x).attr("dy", lineHeight + "em");
+                    if (textAnchor === "end") currentTspan.attr("text-anchor", "end");
+                }
+            }
+
+            currentTspan.text(null);
+            lineTokens.forEach((token, idx) => {
+                currentTspan.append("tspan")
+                    .text((idx > 0 ? " " : "") + token.text)
+                    .style("fill", textPartColors[token.type] || textPartColors.name)
+                    .style("font-weight", token.type === 'count' ? "bold" : "normal");
+            });
+
+            if (textD3.selectAll("tspan > tspan").empty() && textD3.select("tspan").text().length === 0 && originalNodeText) {
+                let t = textD3.select("tspan");
+                let displayText = originalNodeText;
+                t.text(displayText).style("fill", textPartColors.name);
+                if (t.node() && t.node().getComputedTextLength() > maxWidth && displayText.length > 20) {
+                    let estimatedChars = Math.floor(maxWidth / (t.node().getComputedTextLength()/displayText.length) );
+                    displayText = displayText.substring(0, Math.max(0, estimatedChars - 3)) + "...";
+                    t.text(displayText);
+                }
+            }
+        });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,518 @@
+{
+  "communities": {
+    "0": [
+      "app_controllers_academic_levels_controller_py",
+      "app_controllers_contract_types_controller_py",
+      "app_controllers_faculty_controller_py",
+      "app_controllers_graduates_controller_py",
+      "app_controllers_jobs_controller_py",
+      "app_controllers_work_supervisor_controller_py",
+      "app_routes_academic_levels_routes_py",
+      "app_routes_contract_types_routes_py",
+      "app_routes_facultu_routes_py",
+      "app_routes_graduates_routes_py",
+      "app_routes_jobs_routes_py",
+      "app_routes_work_supervisor_routes_py",
+      "config_security_verificar_acceso_modulo",
+      "controllers_faculty_controller_faculty_controller_get_faculty_by_id",
+      "routes_academic_levels_routes_create_academic_level",
+      "routes_academic_levels_routes_delete_academic_level",
+      "routes_academic_levels_routes_edit_academic_level",
+      "routes_academic_levels_routes_get_academic_level",
+      "routes_contract_types_routes_create_contract_type",
+      "routes_contract_types_routes_delete_contract_type",
+      "routes_contract_types_routes_edit_contract_type",
+      "routes_contract_types_routes_get_contract_type",
+      "routes_facultu_routes_create_faculty",
+      "routes_facultu_routes_delete_faculty",
+      "routes_facultu_routes_edit_faculty",
+      "routes_facultu_routes_get_faculties",
+      "routes_facultu_routes_get_faculty",
+      "routes_graduates_routes_create_graduates",
+      "routes_graduates_routes_delete_graduate",
+      "routes_graduates_routes_edit_graduate",
+      "routes_graduates_routes_get_graduate",
+      "routes_jobs_routes_create_job",
+      "routes_jobs_routes_delete_job",
+      "routes_jobs_routes_edit_job",
+      "routes_jobs_routes_get_job",
+      "routes_work_supervisor_routes_create_work_supervisor",
+      "routes_work_supervisor_routes_delete_work_supervisor",
+      "routes_work_supervisor_routes_edit_work_supervisor",
+      "routes_work_supervisor_routes_get_all_work_supervisor",
+      "routes_work_supervisor_routes_get_work_supervisor"
+    ],
+    "1": [
+      "app_config_db_config_py",
+      "app_controllers_continuing_education_controller_py",
+      "app_controllers_employment_statuses_controller_py",
+      "app_controllers_job_offer_controller_py",
+      "app_controllers_user_controller_py",
+      "app_controllers_user_type_controller_py",
+      "app_routes_continuing_education_routes_py",
+      "app_routes_employment_statuses_routes_py",
+      "app_routes_job_offer_routes_py",
+      "app_routes_user_type_routes_py",
+      "app_routes_users_routes_py",
+      "config_db_config_get_db_connection",
+      "config_security_verificar_admin",
+      "routes_continuing_education_routes_create_continuing_education",
+      "routes_continuing_education_routes_delete_continuing_education",
+      "routes_continuing_education_routes_edit_continuing_education",
+      "routes_continuing_education_routes_get_continuing_education",
+      "routes_employment_statuses_routes_create_employment_status",
+      "routes_employment_statuses_routes_delete_employment_status",
+      "routes_employment_statuses_routes_edit_employment_status",
+      "routes_employment_statuses_routes_get_employment_status",
+      "routes_job_offer_routes_create_job_offer",
+      "routes_job_offer_routes_delete_job_offer",
+      "routes_job_offer_routes_edit_job_offer",
+      "routes_job_offer_routes_get_job_offer",
+      "routes_user_type_routes_create_user_type",
+      "routes_user_type_routes_get_all_user_type",
+      "routes_users_routes_create_user",
+      "routes_users_routes_delete_user",
+      "routes_users_routes_edit_user",
+      "routes_users_routes_get_all_users",
+      "routes_users_routes_get_user",
+      "routes_users_routes_validar_user"
+    ],
+    "2": [
+      "components_confirmation_modal_confirmationmodal_closemodal",
+      "components_confirmation_modal_confirmationmodal_createmodal",
+      "components_loading_spinner_loadingspinner_createspinner",
+      "components_loading_spinner_loadingspinner_hide",
+      "components_loading_spinner_skeletonloader",
+      "components_loading_spinner_skeletonloader_create",
+      "components_loading_spinner_skeletonloader_createcardskeleton",
+      "components_loading_spinner_skeletonloader_createlistskeleton",
+      "components_loading_spinner_skeletonloader_createtablerowskeleton",
+      "components_loading_spinner_skeletonloader_remove",
+      "components_toast_notification_toast",
+      "components_toast_notification_toast_createtoast",
+      "components_toast_notification_toast_error",
+      "components_toast_notification_toast_escapehtml",
+      "components_toast_notification_toast_getcontainer",
+      "components_toast_notification_toast_info",
+      "components_toast_notification_toast_removetoast",
+      "components_toast_notification_toast_show",
+      "components_toast_notification_toast_success",
+      "components_toast_notification_toast_warning",
+      "public_js_components_confirmation_modal_js",
+      "public_js_components_loading_spinner_js",
+      "public_js_components_toast_notification_js"
+    ],
+    "3": [
+      "components_app_header_appheader",
+      "components_crud_tabs_manager_crudtabsmanager_findelementbypattern",
+      "components_crud_tabs_manager_crudtabsmanager_getsection",
+      "components_crud_tabs_manager_crudtabsmanager_hideallsections",
+      "components_crud_tabs_manager_crudtabsmanager_togglesection",
+      "components_crud_tabs_manager_crudtabsmanager_updatebuttonstates",
+      "components_curd_actions_bar_crudactionsbar",
+      "components_curd_actions_bar_crudactionsbar_setupeventlisteners",
+      "components_footer_appfooter",
+      "components_footer_appfooter_connectedcallback",
+      "components_footer_appfooter_constructor",
+      "components_logout_logoutbutton",
+      "components_logout_logoutbutton_setupevents",
+      "components_sidebar_appsidebar",
+      "components_sidebar_appsidebar_getcurrentpage",
+      "components_sidebar_appsidebar_render",
+      "public_js_components_crud_tabs_manager_js",
+      "public_js_components_curd_actions_bar_js",
+      "public_js_components_footer_js",
+      "public_js_components_logout_js",
+      "public_js_components_quick_access_cards_js",
+      "public_js_components_sidebar_js",
+      "shared_email_notifier_emailnotifier_init"
+    ],
+    "4": [
+      "app_models_employment_statuses_model_py",
+      "modules_employment_statuses_eliminarestado",
+      "modules_employment_statuses_obtenerestadoporid",
+      "modules_faculty_cargarfacultades",
+      "modules_faculty_contenedorlista",
+      "modules_faculty_eliminarfacultad",
+      "modules_faculty_enviarpeticion",
+      "modules_faculty_obtenerfacultadporid",
+      "modules_jobs_formeditar",
+      "modules_jobs_id_type",
+      "modules_report_cargarestados",
+      "modules_sectors_cargarsectores",
+      "modules_sectors_eliminarsector",
+      "modules_sectors_obtenersectorporid",
+      "modules_user_types_cargarusertypes",
+      "modules_user_types_eliminarusertype",
+      "modules_user_types_obtenerusertypeporid",
+      "public_js_modules_employment_statuses_js",
+      "public_js_modules_faculty_js",
+      "public_js_modules_sectors_js",
+      "public_js_modules_user_types_js"
+    ],
+    "5": [
+      "modules_report_actualizarcontadortotal",
+      "modules_report_actualizarkpis",
+      "modules_report_allgraduates",
+      "modules_report_alllevels",
+      "modules_report_allprograms",
+      "modules_report_allstatuses",
+      "modules_report_badgeestado",
+      "modules_report_cargarniveles",
+      "modules_report_estados_empleado",
+      "modules_report_estadovaciohtml",
+      "modules_report_exportarpdf",
+      "modules_report_filtereddata",
+      "modules_report_generarreporte",
+      "modules_report_limpiarfiltros",
+      "modules_report_nombrenivel",
+      "modules_report_nombreprograma",
+      "modules_report_poblarselectores",
+      "modules_report_renderizarresultados",
+      "public_js_modules_report_js"
+    ],
+    "6": [
+      "app_models_academic_levels_model_py",
+      "app_models_faculty_model_py",
+      "app_models_job_offer_model_py",
+      "app_models_jobs_model_py",
+      "app_models_sectors_model_py",
+      "app_models_user_model_py",
+      "app_models_user_type_model_py",
+      "basemodel",
+      "models_academic_levels_model_academic_levels",
+      "models_faculty_model_faculty",
+      "models_job_offer_model_job_offer",
+      "models_jobs_model_jobs",
+      "models_sectors_model_sectors",
+      "models_user_model_users",
+      "models_user_type_model_user_type"
+    ],
+    "7": [
+      "public_js_shared_email_notifier_js",
+      "shared_email_notifier_construirhtmlcorreo",
+      "shared_email_notifier_email_config",
+      "shared_email_notifier_emailnotifier_enviar",
+      "shared_email_notifier_emailnotifier_notificaraccioncritica",
+      "shared_email_notifier_emailnotifier_notificargraduadocreado",
+      "shared_email_notifier_emailnotifier_notificargraduadoeditado",
+      "shared_email_notifier_emailnotifier_notificargraduadoeliminado",
+      "shared_email_notifier_emailnotifier_notificarofertacreada",
+      "shared_email_notifier_emailnotifier_notificarofertaeliminada",
+      "shared_email_notifier_emailnotifier_notificarreporte",
+      "shared_email_notifier_emailnotifier_notificarusuarioeliminado",
+      "shared_email_notifier_emailnotifier_notificarusuarioregistrado",
+      "shared_email_notifier_eventos"
+    ],
+    "8": [
+      "modules_job_offer_aplicaroferta",
+      "modules_job_offer_cargarofertas",
+      "modules_job_offer_eliminaroferta",
+      "modules_job_offer_lista",
+      "modules_job_offer_logout",
+      "modules_job_offer_obtenerofertaparaeditar",
+      "modules_job_offer_oferta",
+      "modules_jobs_token",
+      "modules_report_rol",
+      "public_js_modules_job_offer_js",
+      "public_js_shared_access_control_js",
+      "shared_access_control_graduatespages"
+    ],
+    "9": [
+      "components_user_button_dropdownmenu",
+      "components_user_button_email",
+      "components_user_button_imagenes",
+      "components_user_button_img",
+      "components_user_button_otherdropdown",
+      "components_user_button_rect",
+      "components_user_button_userbtns",
+      "components_user_button_usermenu",
+      "components_user_button_usernames",
+      "public_js_components_user_button_js"
+    ],
+    "10": [
+      "public_js_shared_script_js",
+      "shared_script_banner1images",
+      "shared_script_banner2images",
+      "shared_script_closebtn",
+      "shared_script_createbanner",
+      "shared_script_defaultactive",
+      "shared_script_hamburger",
+      "shared_script_isclickinside",
+      "shared_script_menulinks",
+      "shared_script_sidebar"
+    ],
+    "11": [
+      "modules_login_btnlogin",
+      "modules_login_eyeicon",
+      "modules_login_formdata",
+      "modules_login_loginform",
+      "modules_login_mensajediv",
+      "modules_login_passwordinput",
+      "modules_login_togglepasswordbtn",
+      "public_js_modules_login_js"
+    ],
+    "12": [
+      "app_controllers_program_controller_py",
+      "app_routes_program_routes_py",
+      "controllers_program_controller_proram_controller",
+      "routes_program_routes_create_program",
+      "routes_program_routes_delete_program",
+      "routes_program_routes_edit_program",
+      "routes_program_routes_get_program"
+    ],
+    "13": [
+      "app_config_security_py",
+      "app_routes_roles_routes_py",
+      "config_security_crear_token",
+      "config_security_rol_requerido",
+      "config_security_verificar_rol",
+      "config_security_verificar_token",
+      "routes_roles_routes_login_u"
+    ],
+    "14": [
+      "public_js_shared_session_validator_js",
+      "shared_session_validator_expires",
+      "shared_session_validator_isprotected",
+      "shared_session_validator_nocache",
+      "shared_session_validator_pragma",
+      "shared_session_validator_protectedpages",
+      "shared_session_validator_validatesession"
+    ],
+    "15": [
+      "app_models_contract_types_model_py",
+      "modules_contract_types_cargartiposcontrato",
+      "modules_contract_types_eliminartipocontrato",
+      "modules_contract_types_listact",
+      "modules_contract_types_obtenercontratoporid",
+      "modules_jobs_formeliminar",
+      "public_js_modules_contract_types_js"
+    ],
+    "16": [
+      "app_models_graduates_model_py",
+      "modules_faculty_configurarformulariocrear",
+      "modules_graduates_eliminargraduado",
+      "modules_graduates_listag",
+      "modules_graduates_obtenergraduadoporid",
+      "modules_report_cargargraduados",
+      "public_js_modules_graduates_js"
+    ],
+    "17": [
+      "app_controllers_sectors_controller_py",
+      "app_routes_sectors_routes_py",
+      "routes_sectors_routes_create_sector",
+      "routes_sectors_routes_delete_sector",
+      "routes_sectors_routes_edit_sector",
+      "routes_sectors_routes_get_sector"
+    ],
+    "18": [
+      "app_models_program_model_py",
+      "models_program_model_program",
+      "modules_programa_eliminarprograma",
+      "modules_programa_listapg",
+      "modules_programa_obtenerprogramaporid",
+      "modules_report_cargarprogramas"
+    ],
+    "19": [
+      "app_models_continuing_education_model_py",
+      "modules_continuing_education_cargareducacioncontinua",
+      "modules_continuing_education_eliminareducacioncontinua",
+      "modules_continuing_education_listace",
+      "modules_continuing_education_obtenereducacionporid",
+      "public_js_modules_continuing_education_js"
+    ],
+    "20": [
+      "app_models_work_supervisor_model_py",
+      "modules_work_supervisor_cargarsupervisores",
+      "modules_work_supervisor_eliminarsupervisor",
+      "modules_work_supervisor_listaws",
+      "modules_work_supervisor_obtenersupervisorporid",
+      "public_js_modules_work_supervisor_js"
+    ],
+    "21": [
+      "modules_jobs_cargarempleos",
+      "modules_jobs_contenedorindividual",
+      "modules_jobs_eliminarempleo",
+      "modules_jobs_listajobs",
+      "modules_jobs_obtenerempleoporid",
+      "public_js_modules_jobs_js"
+    ],
+    "22": [
+      "modules_academic_level_cargarnivelesacademicos",
+      "modules_academic_level_eliminarnivelacademico",
+      "modules_academic_level_listaal",
+      "modules_academic_level_obtenernivelporid",
+      "modules_jobs_formbuscar",
+      "public_js_modules_academic_level_js"
+    ],
+    "23": [
+      "modules_jobs_formcrear",
+      "modules_user_data",
+      "modules_user_registrarusuario",
+      "public_js_modules_user_js"
+    ],
+    "24": [
+      "public_js_shared_api_interceptor_js",
+      "shared_api_interceptor_obtenertiempoexpiraciontoken",
+      "shared_api_interceptor_redirigirallogin",
+      "shared_api_interceptor_verificarexpiraciontoken"
+    ],
+    "25": [
+      "modules_tabs_tabsmodule",
+      "public_js_modules_tabs_js"
+    ],
+    "26": [
+      "api_index_py"
+    ],
+    "27": [
+      "app_main_py"
+    ],
+    "28": [
+      "public_js_components_datatable_initializer_js"
+    ]
+  },
+  "cohesion": {
+    "0": 0.1,
+    "1": 0.14,
+    "2": 0.13,
+    "3": 0.15,
+    "4": 0.14,
+    "5": 0.13,
+    "6": 0.13,
+    "7": 0.25,
+    "8": 0.18,
+    "9": 0.2,
+    "10": 0.2,
+    "11": 0.25,
+    "12": 0.43,
+    "13": 0.33,
+    "14": 0.29,
+    "15": 0.29,
+    "16": 0.29,
+    "17": 0.53,
+    "18": 0.33,
+    "19": 0.33,
+    "20": 0.33,
+    "21": 0.33,
+    "22": 0.33,
+    "23": 0.5,
+    "24": 0.83,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0
+  },
+  "gods": [
+    {
+      "id": "config_db_config_get_db_connection",
+      "label": "get_db_connection()",
+      "degree": 55
+    },
+    {
+      "id": "config_security_verificar_acceso_modulo",
+      "label": "verificar_acceso_modulo()",
+      "degree": 45
+    },
+    {
+      "id": "models_program_model_program",
+      "label": "program",
+      "degree": 16
+    },
+    {
+      "id": "modules_jobs_token",
+      "label": "token",
+      "degree": 15
+    },
+    {
+      "id": "modules_jobs_formcrear",
+      "label": "formCrear",
+      "degree": 13
+    },
+    {
+      "id": "modules_faculty_configurarformulariocrear",
+      "label": "configurarFormularioCrear()",
+      "degree": 12
+    },
+    {
+      "id": "modules_faculty_enviarpeticion",
+      "label": "enviarPeticion()",
+      "degree": 12
+    },
+    {
+      "id": "modules_jobs_formbuscar",
+      "label": "formBuscar",
+      "degree": 12
+    },
+    {
+      "id": "modules_jobs_formeditar",
+      "label": "formEditar",
+      "degree": 12
+    },
+    {
+      "id": "modules_jobs_formeliminar",
+      "label": "formEliminar",
+      "degree": 12
+    }
+  ],
+  "surprises": [
+    {
+      "source": "get_db_connection()",
+      "target": "create_academic_level()",
+      "source_files": [
+        "app/config/db_config.py",
+        "app/routes/academic_levels_routes.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "get_db_connection()",
+      "target": "get_academic_level()",
+      "source_files": [
+        "app/config/db_config.py",
+        "app/routes/academic_levels_routes.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "get_db_connection()",
+      "target": "edit_academic_level()",
+      "source_files": [
+        "app/config/db_config.py",
+        "app/routes/academic_levels_routes.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "get_db_connection()",
+      "target": "delete_academic_level()",
+      "source_files": [
+        "app/config/db_config.py",
+        "app/routes/academic_levels_routes.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "get_db_connection()",
+      "target": "create_contract_type()",
+      "source_files": [
+        "app/config/db_config.py",
+        "app/routes/contract_types_routes.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

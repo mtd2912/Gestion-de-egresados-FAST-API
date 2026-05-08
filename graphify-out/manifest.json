@@ -1,0 +1,506 @@
+{
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\api\\index.py": {
+    "mtime": 1778257267.0620108,
+    "hash": "ff0f2d31d236c01bdd3e4c740e0d0de0"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\main.py": {
+    "mtime": 1778257267.1100235,
+    "hash": "7e5057b5ca2f82a22d0c65f537876c21"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\config\\db_config.py": {
+    "mtime": 1778258145.7264955,
+    "hash": "4eb0ca459bb7b7be65a58849ab336019"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\config\\security.py": {
+    "mtime": 1778257267.2815433,
+    "hash": "00575b616f4037ec5cbbe58417c6f175"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\academic_levels_controller.py": {
+    "mtime": 1778257267.5400865,
+    "hash": "3b7c405be08dee80e027e362e36790a5"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\continuing_education_controller.py": {
+    "mtime": 1778257267.5766423,
+    "hash": "8a87dabd3f542542c64826aa9595e562"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\contract_types_controller.py": {
+    "mtime": 1778257267.6142013,
+    "hash": "5f17a0253ea6ea2664425752337935c1"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\employment_statuses_controller.py": {
+    "mtime": 1778257267.6492314,
+    "hash": "abaa306ebc885654707d804ba4332299"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\faculty_controller.py": {
+    "mtime": 1778257267.685239,
+    "hash": "4d3331d520b8a110159fe51b40d05b21"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\graduates_controller.py": {
+    "mtime": 1778257267.7213287,
+    "hash": "5bc201a0cf529ba97e19a3ce06792264"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\jobs_controller.py": {
+    "mtime": 1778257267.793355,
+    "hash": "ad1bd5acfcafe788989a6cc17bba1e47"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\job_offer_controller.py": {
+    "mtime": 1778257267.7571478,
+    "hash": "cdede535fe92657ee39cedfa8e04b05c"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\program_controller.py": {
+    "mtime": 1778257267.8309276,
+    "hash": "99a83cedb0cf8b3fef4a0261fd126c3c"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\sectors_controller.py": {
+    "mtime": 1778257267.8641367,
+    "hash": "fed34fc0f11ebc61ecc8a72d313bd0fb"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\user_controller.py": {
+    "mtime": 1778257267.8991437,
+    "hash": "2ba9180ebb0bf1e5c49f7b0306f45eb6"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\user_type_controller.py": {
+    "mtime": 1778257267.9343598,
+    "hash": "737ea009cb49d823d20b2dcd49c5d14c"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\controllers\\work_supervisor_controller.py": {
+    "mtime": 1778257267.9958723,
+    "hash": "322204dc13db8e2f868ade43abf84a56"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\academic_levels_model.py": {
+    "mtime": 1778257269.055293,
+    "hash": "1e51f8a9e1deba55a55368f1f52f634f"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\continuing_education_model.py": {
+    "mtime": 1778257269.0942903,
+    "hash": "af4663f37e5e405986b7f9f54f710118"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\contract_types_model.py": {
+    "mtime": 1778257269.1377895,
+    "hash": "cac7c10816f1a2108b811f6ede7b3473"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\employment_statuses_model.py": {
+    "mtime": 1778257269.174042,
+    "hash": "2ac0b8652822f49feb569b70c4b5a4d6"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\faculty_model.py": {
+    "mtime": 1778257269.2091706,
+    "hash": "33f117acee8fd41dbc4d7fb9d50701c0"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\graduates_model.py": {
+    "mtime": 1778257269.2441535,
+    "hash": "48096cb34fcd22d933c08b799eb49cab"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\jobs_model.py": {
+    "mtime": 1778257269.3165853,
+    "hash": "85b5140f561d6cfaee83ec533398d96b"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\job_offer_model.py": {
+    "mtime": 1778257269.2779057,
+    "hash": "d64096f0a3bbdac2062e7288440c667f"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\program_model.py": {
+    "mtime": 1778257269.3515017,
+    "hash": "d081244b021535f9af98186f20b91939"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\sectors_model.py": {
+    "mtime": 1778257269.3918076,
+    "hash": "a050c41056ae7449c3228486e2625d13"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\user_model.py": {
+    "mtime": 1778257269.4338224,
+    "hash": "2284fa35fdd50a0ff02738f1e8071395"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\user_type_model.py": {
+    "mtime": 1778257269.4706807,
+    "hash": "cfc1e640e9856cc4689c0556d1216685"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\models\\work_supervisor_model.py": {
+    "mtime": 1778257269.5087047,
+    "hash": "4bebcdad0b4ae3f139863d1799157ba2"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\academic_levels_routes.py": {
+    "mtime": 1778257270.4124126,
+    "hash": "d33c4b29bf3d7ed04dc82475bb5e4460"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\continuing_education_routes.py": {
+    "mtime": 1778257270.4516318,
+    "hash": "72686ce858961e377aa1ab7278ff4746"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\contract_types_routes.py": {
+    "mtime": 1778257270.486151,
+    "hash": "bfaab4420887bb07daf257bbbb3a1015"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\employment_statuses_routes.py": {
+    "mtime": 1778257270.5238216,
+    "hash": "8dfeccf29f8f54bf06de1f8489f5ce8a"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\facultu_routes.py": {
+    "mtime": 1778257270.5588474,
+    "hash": "589c4ee3dd451a2b40acbc70e5f92f16"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\graduates_routes.py": {
+    "mtime": 1778257270.5940828,
+    "hash": "d0952280c915c26522253b286d128aff"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\jobs_routes.py": {
+    "mtime": 1778257270.6584902,
+    "hash": "9c0f3f612b918b1f843cc9d3e6658a53"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\job_offer_routes.py": {
+    "mtime": 1778257270.6252596,
+    "hash": "56907b19c267a0c620f124f2529ba702"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\program_routes.py": {
+    "mtime": 1778257270.691486,
+    "hash": "d2a4d93a9d61cad482c603bc795caf30"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\roles_routes.py": {
+    "mtime": 1778257270.724563,
+    "hash": "168497dc128bf60400c8f9ddf76b4b31"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\sectors_routes.py": {
+    "mtime": 1778257270.7565799,
+    "hash": "216619155a7128ba9da7e9bac9036a6d"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\users_routes.py": {
+    "mtime": 1778257270.8201802,
+    "hash": "c355adce2e571e562e915153eeb1fca3"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\user_type_routes.py": {
+    "mtime": 1778257270.7886167,
+    "hash": "0c672f22ed6a9d29cbbf6395021481d8"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\routes\\work_supervisor_routes.py": {
+    "mtime": 1778257270.865017,
+    "hash": "28b63515841f9143b4dd0569b3565d37"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\sql\\script.sql": {
+    "mtime": 1778257271.9077084,
+    "hash": "1c1ef607fd8840b2369b34e19509dc84"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\app-header.js": {
+    "mtime": 1778257273.464143,
+    "hash": "3f4e2f6a93ec607407f8b1a24b57b724"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\confirmation-modal.js": {
+    "mtime": 1778257273.4897563,
+    "hash": "2115811a661acb407013a813f104efdf"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\crud-tabs-manager.js": {
+    "mtime": 1778257273.5088418,
+    "hash": "bace59123604453c118d75f572e90b2b"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\curd-actions-bar.js": {
+    "mtime": 1778257273.5269434,
+    "hash": "fb41216f4ade9cc3bfd0ec5e025afb1f"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\datatable-initializer.js": {
+    "mtime": 1778257273.5444014,
+    "hash": "b636cd8af2f1de6fdfa174d5a5fa27e2"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\footer.js": {
+    "mtime": 1778257273.5609438,
+    "hash": "10cfca18b6977ab772a1d772b0944f9c"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\loading-spinner.js": {
+    "mtime": 1778257273.579269,
+    "hash": "a9a992dcb898bc1b5bfa50c632e0b198"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\logout.js": {
+    "mtime": 1778257273.5987864,
+    "hash": "ba606a0001162798adeec0973bf64123"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\quick-access-cards.js": {
+    "mtime": 1778257273.6179094,
+    "hash": "c29122b06a2571b106cb4d3a43c28fc3"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\sidebar.js": {
+    "mtime": 1778257273.6355803,
+    "hash": "ca0cf9f22e70aa89f2eb657a728df394"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\toast-notification.js": {
+    "mtime": 1778257273.652655,
+    "hash": "2a9f9f47f536ea75a6c5478d2793bcad"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\components\\user-button.js": {
+    "mtime": 1778257273.6708727,
+    "hash": "98f78a366d02669579e8c11938a2ac5e"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\academic_level.js": {
+    "mtime": 1778257273.7041209,
+    "hash": "34a018d9f02b62e589853725393fd2e5"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\continuing_education.js": {
+    "mtime": 1778257273.7216623,
+    "hash": "2d7cd6cca6fb0aa28e2f4603892adaca"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\contract_types.js": {
+    "mtime": 1778257273.737717,
+    "hash": "3e95038ad0bf1b222e6a0377e7d8fbee"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\employment_statuses.js": {
+    "mtime": 1778257273.7568164,
+    "hash": "4e7e448d26a62ab8d3b1aeb25fc6fab9"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\faculty.js": {
+    "mtime": 1778257273.775314,
+    "hash": "4abee61581afa9309178cb95b950d340"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\graduates.js": {
+    "mtime": 1778257273.7957866,
+    "hash": "99e5198f80436095c86862f47b2d853e"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\jobs.js": {
+    "mtime": 1778257273.8409998,
+    "hash": "649cb7f0e4c214af9a6dc7a487970150"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\job_offer.js": {
+    "mtime": 1778257273.8168938,
+    "hash": "84b9ef3eb67b83b886d52d8dd935a514"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\login.js": {
+    "mtime": 1778257273.8582368,
+    "hash": "ec639985372f9e9161860996c2d4bdee"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\programa.js": {
+    "mtime": 1778257273.876368,
+    "hash": "8264950f48047784e244896810b2b994"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\report.js": {
+    "mtime": 1778257273.8929386,
+    "hash": "7fa2125e5995baed7adfe75572968ef9"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\sectors.js": {
+    "mtime": 1778257273.9110723,
+    "hash": "279d47d9a209cd5c4e65853b8810da1a"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\tabs.js": {
+    "mtime": 1778257273.9292064,
+    "hash": "73751c4456bab3563649274258724877"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\user.js": {
+    "mtime": 1778257273.949056,
+    "hash": "117476c87ab53349e1842add4c0ad22e"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\user_types.js": {
+    "mtime": 1778257273.9678006,
+    "hash": "ea1fd469beea76388cd5f4e643247165"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\modules\\work_supervisor.js": {
+    "mtime": 1778257273.9872706,
+    "hash": "b18e27ba3f99515104c59b4848acbce4"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\shared\\access-control.js": {
+    "mtime": 1778257274.0277064,
+    "hash": "29740770444134fe7f7897363156679f"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\shared\\api-interceptor.js": {
+    "mtime": 1778257274.0448127,
+    "hash": "3028277468c5801d8e6112e0c978f882"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\shared\\email-notifier.js": {
+    "mtime": 1778257274.067412,
+    "hash": "c7f058ba9310d11be4a6baae7674e143"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\shared\\script.js": {
+    "mtime": 1778257274.0829532,
+    "hash": "4cb1709698235bf8b1f8bb4951e5e9df"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\js\\shared\\session-validator.js": {
+    "mtime": 1778257274.1011796,
+    "hash": "65b12e003a27d3b92fad1c0aa2a67089"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\config.txt": {
+    "mtime": 1778257266.9530828,
+    "hash": "77fcaaa1c902b2e9614cad6a5b57e68a"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\requirements.txt": {
+    "mtime": 1778257266.9886503,
+    "hash": "642bba7077d6f3788a8955a90328525f"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\app\\sql\\datos.txt": {
+    "mtime": 1778257271.8898752,
+    "hash": "fdfd1c5e6e380ce398f801239e21d242"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\index.html": {
+    "mtime": 1778257271.9434,
+    "hash": "ba94867be0b542107ba995d2b8ea9804"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\academic_level.html": {
+    "mtime": 1778257274.144154,
+    "hash": "1f3d7a33a9deffea84d6c3e535d58633"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\contract_types.html": {
+    "mtime": 1778257274.1652434,
+    "hash": "49ef7ad327c2c0f97d0c685216ae1274"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\countinuing_education.html": {
+    "mtime": 1778257274.188093,
+    "hash": "0b31af48f535c55ad4ca19d970ba7e42"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\dashboard.html": {
+    "mtime": 1778257274.2101705,
+    "hash": "5564330d7de1dd52e16e629d27551a4a"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\employment_statuses.html": {
+    "mtime": 1778257274.231248,
+    "hash": "995657bc4d6db47de0f5d0f9f9a9face"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\faculty.html": {
+    "mtime": 1778257274.260403,
+    "hash": "b6a74a8dea7c13627e9240d91e0e0825"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\graduates.html": {
+    "mtime": 1778257274.2855372,
+    "hash": "0ae8ec770b2f9e224a9904910af22d42"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\jobs.html": {
+    "mtime": 1778257274.3490486,
+    "hash": "2790dbaa92b228341b3dc1cad07e6fa3"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\job_offer.html": {
+    "mtime": 1778257274.3079007,
+    "hash": "ab3c577fb9c61f3b10c6277c93062b99"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\job_offer_mostrar.html": {
+    "mtime": 1778257274.3289535,
+    "hash": "01a39fff4474416da424372f342f4223"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\login.html": {
+    "mtime": 1778257274.3711176,
+    "hash": "42b3ec0876c72d695a5e09d224fe54c9"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\programa.html": {
+    "mtime": 1778257274.3928816,
+    "hash": "4174e77d86d291c8082d74829938dfc0"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\register.html": {
+    "mtime": 1778257274.417801,
+    "hash": "ffcb6ecd2b25759dacda1f32312f0d6c"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\reports.html": {
+    "mtime": 1778257274.4395578,
+    "hash": "caee542bbe5a598be6fd6d49c761474f"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\sectors.html": {
+    "mtime": 1778257274.4634755,
+    "hash": "39eb12f97295f4653f9301f6cf7e8895"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\user_types.html": {
+    "mtime": 1778257274.4845867,
+    "hash": "a7ad81222d2ce53141143ef03c746569"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\pages\\work_supervisor.html": {
+    "mtime": 1778257274.5048726,
+    "hash": "681fa6342c5dd22f4f16029575f96344"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\banner1\\image1.png": {
+    "mtime": 1778257272.4588697,
+    "hash": "d340130f1b39429db72767771bfcc33e"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\banner1\\image2.png": {
+    "mtime": 1778257272.487876,
+    "hash": "1f8e08511083297c73d75686c226a06f"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\banner1\\image3.png": {
+    "mtime": 1778257272.5328503,
+    "hash": "1b56bb68bd2e6845240281f762bd08ee"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\banner2\\image1.png": {
+    "mtime": 1778257272.581681,
+    "hash": "6e0ba3d30461272326e88b2235a57025"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\banner2\\image2.png": {
+    "mtime": 1778257272.62721,
+    "hash": "8a6cf4134c58804fdf510e66d0daccc0"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\banner2\\image3.png": {
+    "mtime": 1778257272.6599329,
+    "hash": "56a2e1d234b5d6929f5c6f0c29b3d279"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\noticias\\image1.png": {
+    "mtime": 1778257272.7039366,
+    "hash": "3f011d903b61979413bba2adc6d12744"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\noticias\\image2.png": {
+    "mtime": 1778257272.7300186,
+    "hash": "ddb3dd6a2e6d3ee9ce94d223474b5237"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\noticias\\image3.png": {
+    "mtime": 1778257272.7529979,
+    "hash": "5b18ab22331691ebd0ab64a974979191"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\papelera\\banner.png": {
+    "mtime": 1778257272.7932374,
+    "hash": "9cf71b8a2224771f8ed77046a8fc106a"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\papelera\\becas.png": {
+    "mtime": 1778257272.8132746,
+    "hash": "0f1171c492cfa364a8074845a118475e"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\papelera\\beneficios.png": {
+    "mtime": 1778257272.8358095,
+    "hash": "47b0bc8a8756de8604b5430a53f666c8"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\papelera\\premio.png": {
+    "mtime": 1778257272.9056404,
+    "hash": "c11600493ca0d99925a32006bb0a536f"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\admin.png": {
+    "mtime": 1778257273.1188667,
+    "hash": "c76ac7b76bc30ff8e2ac5cbed3a08336"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\administrativo.png": {
+    "mtime": 1778257273.147017,
+    "hash": "71deaeee0bca004911c6a9b2f19cc6b4"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\dont_see.png": {
+    "mtime": 1778257273.1731174,
+    "hash": "8aaf7e1da9a2134559f73af5ac28fc48"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\egresado.png": {
+    "mtime": 1778257273.2028549,
+    "hash": "b209cb5e2e0ae335cdf0ec2fef65401d"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\facebook.png": {
+    "mtime": 1778257273.224394,
+    "hash": "3221737f8e555b9361fcf1d1fa7ac0f6"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\instagram.png": {
+    "mtime": 1778257273.244815,
+    "hash": "cbbd192cec46610b999520d24036ce85"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\linkedin.png": {
+    "mtime": 1778257273.2631001,
+    "hash": "ba96073000316611a181f146a7dc14ef"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\logo.png": {
+    "mtime": 1778257273.2942889,
+    "hash": "afd7150a6f0a287334060e00609ef6dc"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\q.png": {
+    "mtime": 1778257273.316299,
+    "hash": "748be2fc3fc4d01c909518af4885a8a6"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\salir.png": {
+    "mtime": 1778257273.3328116,
+    "hash": "57ad03238ee01967402e173fb2931f89"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\see.png": {
+    "mtime": 1778257273.3536084,
+    "hash": "3d09815500b9da2ea5823c0c735532ac"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\twitter.png": {
+    "mtime": 1778257273.37623,
+    "hash": "892c474d778eeeae06bcc767fe7b30cf"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\user.png": {
+    "mtime": 1778257273.3974752,
+    "hash": "2c6e94aaf20d66610132b533ae100324"
+  },
+  "C:\\Users\\matil\\Downloads\\Egresados-cul-master\\Egresados-cul-master\\public\\img\\png\\youtube.png": {
+    "mtime": 1778257273.4185338,
+    "hash": "222804152b8aba930347844312224b7b"
+  }
+}
